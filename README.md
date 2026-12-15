@@ -7,16 +7,12 @@ AtliQ Hardware, a rapidly growing global consumer electronics company, suffered 
 * **Eliminate Blind Spots:** Track Net Sales, Gross Margin, and Net Profit across regions including ***Latin America*** to catch margin leaks and underperforming segments early.
 * **Improve Forecast Accuracy:** Monitor Net Error and Forecast Accuracy % in Supply Chain to reduce inventory risks and prevent future financial losses.
 * **Enable Self-Service Decisions:** Provide role-specific views across Finance, Sales, Marketing, Supply Chain, and Executive teams to replace guesswork with real-time data.
-## Tools & Technologies
-- **Power BI Desktop & Service:** Data modeling, DAX calculations, interactive report design, and cloud publishing.
-- **Power Query:** Data cleaning, transformation, and ETL pipeline automation.
-- **MySQL:** Extracting and querying large-scale transactional datasets (~4M+ records).
-- **Microsoft Excel:** Supplementary data integration and financial metric validation.
-- **DAX Studio:** Performance tuning and data model optimization.
+## Tech Stack & Key Skills
+- **Power BI Desktop & Service:** Data modeling, report design, custom tooltips, page navigation, and cloud publishing.
+- **DAX (Data Analysis Expressions):** Dynamic P&L statements, YoY growth, YTD/YTG metrics, and Forecast Accuracy calculations.
+- **Power Query (M Language):** ETL pipeline automation, data cleaning, and multi-source transformation.
+- **MySQL:** Extracting and querying large-scale relational datasets (~4M+ records).
+- **Microsoft Excel:** Secondary financial data integration and metric validation.
+- **Data Modeling & UI/UX:** Designed a Snowflake Schema and role-based dashboards across Finance, Sales, Marketing, Supply Chain, and Executive teams.
 
-## Key Skills Demonstrated
-- **Data Modeling:** Designed an efficient Snowflake Schema linking multiple fact and dimension tables.
-- **DAX & Financial Modeling:** Built dynamic P&L statements, YoY growth metrics, and Supply Chain Forecast Accuracy measures.
-- **Dashboard UI/UX:** Created role-based views with custom tooltips, page navigation, and dynamic titles.
-- **Business Acumen:** Translated raw multi-department data into actionable insights for Finance, Sales, Marketing, Supply Chain, and Executive leadership.
 
