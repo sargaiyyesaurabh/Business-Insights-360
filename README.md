@@ -40,5 +40,9 @@ AtliQ Hardware, a rapidly growing global consumer electronics company, suffered 
 ### 6. Supply Chain View
 - Tracks inventory reliability and forecasting efficiency using Forecast Accuracy %, Net Error, and Absolute Error.
 
+## Data Modeling
+Built a *Snowflake Schema* connecting central fact tables (fact_sales_monthly, fact_forecast_monthly) with dimension tables (dim_customer, dim_product, dim_market, dim_date) and supplementary cost/expense tables (freight_cost, gross_price, manufacturing_cost, operational_expense).
+
+
 
 
