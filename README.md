@@ -45,7 +45,7 @@ Built a *Snowflake Schema* connecting central fact tables (fact_sales_monthly, f
 
 ## Key Business Insights
 - *Latin America Losses:* High operational expenses and heavy discounting eroded net profits despite growing sales volume in the region.
-- *Top Revenue Drivers:* Retailers (such as Amazon and Flipkart) generated the highest Net Sales volume, while the PC and Peripherals segments drove core revenue.
+- *Top Revenue Drivers:* Retailers (such as Amazon and AtliQ Exclusive) generated the highest Net Sales volume, while the PC and Peripherals segments drove core revenue.
 - *Forecasting Gaps:* Specific product categories showed high Net Error and low Forecast Accuracy %, leading to excess inventory holding costs and stockouts.
 
 
