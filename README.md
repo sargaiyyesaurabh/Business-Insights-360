@@ -2,7 +2,6 @@
 
 ## Problem Statement
 AtliQ Hardware, a rapidly growing global consumer electronics company, suffered major financial losses in its Latin America operations after opening new stores based on intuition, manual surveys, and fragmented Excel files. Because the company lacked a centralized, scalable business intelligence system to track performance across its expanding global markets, leadership struggled to identify margin leaks, forecast inaccuracies, and underperforming segments before significant losses occurred.
-
 ## Project Objective
 * Centralize Data: Replace disconnected Excel files by integrating 4M+ records from MySQL and Excel into a single automated Power BI model.
 * Eliminate Blind Spots: Track Net Sales, Gross Margin, and Net Profit across regions—including Latin America—to catch margin leaks and underperforming segments early.
