@@ -19,26 +19,26 @@ AtliQ Hardware, a rapidly growing global consumer electronics company, suffered 
 
 ### 1. Home & Navigation View
 - Central landing page providing quick access to all department views, project overview, and key objectives.
-*(Paste your Home View screenshot here)*
+
 
 ### 2. Executive View
 - High-level summary of revenue, gross margin, market share, and overall company performance for C-suite leadership.
-*(Paste your Executive View screenshot here)*
+
 
 ### 3. Finance View
 - Dynamic Profit & Loss (P&L) statement tracking Net Sales, COGS, Gross Margin, Operational Expenses, and Net Profit across fiscal years and markets.
-*(Paste your Finance View screenshot here)*
+
 
 ### 4. Sales View
 - Evaluates customer performance (top and bottom performers), Net Sales, and Gross Margin using a profitability/growth matrix.
-*(Paste your Sales View screenshot here)*
+
 
 ### 5. Marketing View
 - Analyzes product, segment, and category performance alongside unit economics to optimize marketing spend.
-*(Paste your Marketing View screenshot here)*
+
 
 ### 6. Supply Chain View
 - Tracks inventory reliability and forecasting efficiency using Forecast Accuracy %, Net Error, and Absolute Error.
-*(Paste your Supply Chain View screenshot here)*
+
 
 
