@@ -19,26 +19,27 @@ AtliQ Hardware, a rapidly growing global consumer electronics company, suffered 
 
 ### 1. Home & Navigation View
 - Central landing page providing quick access to all department views, project overview, and key objectives.
+<img width="1288" height="728" alt="Home-BI" src="https://github.com/user-attachments/assets/c8e8c09a-5464-41e7-92c7-c1d2032f04b0" />
 
-
-### 2. Executive View
-- High-level summary of revenue, gross margin, market share, and overall company performance for C-suite leadership.
-
-
-### 3. Finance View
+### 2. Finance View
 - Dynamic Profit & Loss (P&L) statement tracking Net Sales, COGS, Gross Margin, Operational Expenses, and Net Profit across fiscal years and markets.
+<img width="1285" height="725" alt="Finance-BI" src="https://github.com/user-attachments/assets/4a290079-f374-41f2-b5ff-8e02d1135b94" />
 
-
-### 4. Sales View
+### 3. Sales View
 - Evaluates customer performance (top and bottom performers), Net Sales, and Gross Margin using a profitability/growth matrix.
+<img width="1288" height="727" alt="Sales-Bi" src="https://github.com/user-attachments/assets/05f2f11b-75af-41bc-b7ef-91d1b017b977" />
 
-
-### 5. Marketing View
+### 4. Marketing View
 - Analyzes product, segment, and category performance alongside unit economics to optimize marketing spend.
+<img width="1287" height="727" alt="Maeketing-BI" src="https://github.com/user-attachments/assets/42767ea1-be85-46d8-bdf8-17c7946a7bf8" />
 
-
-### 6. Supply Chain View
+### 5. Supply Chain View
 - Tracks inventory reliability and forecasting efficiency using Forecast Accuracy %, Net Error, and Absolute Error.
+<img width="1287" height="727" alt="Supply-BI" src="https://github.com/user-attachments/assets/683c50cd-04c7-424c-8d1f-31799985af77" />
+
+### 6. Executive View
+- High-level summary of revenue, gross margin, market share, and overall company performance for C-suite leadership.
+<img width="1288" height="732" alt="Executive-BI" src="https://github.com/user-attachments/assets/c8e2dd03-0526-4e6c-b1f5-b7013b56e0ee" />
 
 ## Data Modeling
 Built a *Snowflake Schema* connecting central fact tables (fact_sales_monthly, fact_forecast_monthly) with dimension tables (dim_customer, dim_product, dim_market, dim_date) and supplementary cost/expense tables (freight_cost, gross_price, manufacturing_cost, operational_expense).
