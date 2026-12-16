@@ -31,7 +31,7 @@ AtliQ Hardware, a rapidly growing global consumer electronics company, suffered 
 
 ### 4. Marketing View
 - Analyzes product, segment, and category performance alongside unit economics to optimize marketing spend.
-<img width="1287" height="727" alt="Maeketing-BI" src="https://github.com/user-attachments/assets/42767ea1-be85-46d8-bdf8-17c7946a7bf8" />
+<img width="1287" height="727" alt="Marketing-BI" src="https://github.com/user-attachments/assets/604977d6-d978-40b1-9548-e477d9666e7b" />
 
 ### 5. Supply Chain View
 - Tracks inventory reliability and forecasting efficiency using Forecast Accuracy %, Net Error, and Absolute Error.
