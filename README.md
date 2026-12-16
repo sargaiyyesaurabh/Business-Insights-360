@@ -43,6 +43,7 @@ AtliQ Hardware, a rapidly growing global consumer electronics company, suffered 
 
 ## Data Modeling
 Built a *Snowflake Schema* connecting central fact tables (fact_sales_monthly, fact_forecast_monthly) with dimension tables (dim_customer, dim_product, dim_market, dim_date) and supplementary cost/expense tables (freight_cost, gross_price, manufacturing_cost, operational_expense).
+<img width="1248" height="785" alt="Data Modelling-BI" src="https://github.com/user-attachments/assets/3147adc5-abaf-4302-bcfc-dc4eb6eeffa3" />
 
 ## Key Business Insights
 - *Latin America Losses:* High operational expenses and heavy discounting eroded net profits despite growing sales volume in the region.
